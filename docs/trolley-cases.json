@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "description": "Independent acceptance values for the ideal trolley lesson. Lengths in metres, times in seconds. Positive x points forward. Compare the centres at the first downward return to release height.",
+  "gravity": 9.81,
+  "upwardSpeed": 1.962,
+  "flightTime": 0.4,
+  "apexTime": 0.2,
+  "apexHeight": 0.1962,
+  "absoluteToleranceMetres": 0.0001,
+  "trials": [
+    {
+      "id": "steady",
+      "initialSpeed": 0.6,
+      "acceleration": 0,
+      "expectedAtReturn": {
+        "ballX": 0.24,
+        "zeroX": 0.24,
+        "ballMinusZero": 0,
+        "finalSpeed": 0.6
+      }
+    },
+    {
+      "id": "accelerate",
+      "initialSpeed": 0.6,
+      "acceleration": 0.8,
+      "expectedAtReturn": {
+        "ballX": 0.24,
+        "zeroX": 0.304,
+        "ballMinusZero": -0.064,
+        "finalSpeed": 0.92
+      }
+    },
+    {
+      "id": "brake",
+      "initialSpeed": 0.6,
+      "acceleration": -0.8,
+      "expectedAtReturn": {
+        "ballX": 0.24,
+        "zeroX": 0.176,
+        "ballMinusZero": 0.064,
+        "finalSpeed": 0.28
+      }
+    },
+    {
+      "id": "fasterStart",
+      "initialSpeed": 0.9,
+      "acceleration": 0.8,
+      "expectedAtReturn": {
+        "ballX": 0.36,
+        "zeroX": 0.424,
+        "ballMinusZero": -0.064,
+        "finalSpeed": 1.22
+      }
+    }
+  ]
+}

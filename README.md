@@ -4,6 +4,10 @@ Source edition of the browser and Apple Silicon game. The world, actors, renderi
 
 **This is a source checkout.** The public repository excludes the private city data, generated character meshes, large assets, local references, game saves, installed dependencies, captures, binaries and movies. It contains no video files. A full city build requires the owner's local input set.
 
+## Discovery School proposal
+
+The [remote agent brief](AGENT_PROMPT.md), [classroom and film plan](docs/LEARNING_PLAN.md) and [four test cases](docs/trolley-cases.json) describe the next development cycle. The baseline game does not yet include the trolley lesson.
+
 ## Start without private files
 
 Use Node 22.12 or newer. For the pure simulation, save and facial-curve tests, run `npm test` with Node 24. For development, use `npm ci` at the root. Set `ELECTRON_SKIP_BINARY_DOWNLOAD=1` for a browser-only install. Run new lesson tests without imported assets. The original source lives under `src/`, the Three.js viewer under `vendor/viewer/src/`, the Electron shell under `desktop/`.
