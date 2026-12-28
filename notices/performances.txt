@@ -1,0 +1,30 @@
+Neil and Rohan • Walking and face materials
+
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+Carnegie Mellon Graphics Lab, https://mocap.cs.cmu.edu/
+Walks 07_01 and 35_01. BVH conversion by Bruce Hahne, cgspeed.com.
+The game contains edited, reduced motion curves fitted to its own characters.
+
+Facial texture detail from the MakeHuman Community Skins 02 CC0 collection.
+MargaretToigo, young_lightskinned_male_diffuse_Bronze and
+young_lightskinned_male_diffuse_Freckles. Cropped to the facial UV region,
+converted to JPEG and combined with game materials.
+https://static.makehumancommunity.org/assets/assetpacks/skins02.html
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Facial movement • Terrace edition
+
+Facial timing data derived from two recordings by Clément Bucco-Lechat
+(Pleclown), 29 May 2014. Creative Commons Attribution-ShareAlike 3.0 Unported.
+20140529 - Smiling
+https://commons.wikimedia.org/wiki/File:20140529_-_Smiling.webm
+20140529 - Blinking
+https://commons.wikimedia.org/wiki/File:20140529_-_Blinking.webm
+
+The normalized expression curves in expressions.json, and the intermediate
+tracks in art/facial, are shared under the same CC BY-SA 3.0 terms.
+https://creativecommons.org/licenses/by-sa/3.0/
+Changes include expression estimation with MediaPipe, removal of neutral
+offsets, selecting six blinks, filtering, timing, amplitude and retargeting
+to the fictional avatars. No images, speech or likeness from the source
+videos are included in the game.

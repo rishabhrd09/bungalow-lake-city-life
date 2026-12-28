@@ -1,0 +1,57 @@
+{
+  "name": "bungalow-lake-city-life",
+  "productName": "Bungalow Lake City Life",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "author": "Lake City Life",
+  "description": "Life by the Lake • an independent local city simulation",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "npm run build:web && npm run preview",
+    "preview": "node tools/serve.mjs",
+    "build:web": "node tools/import-assets.mjs --check && node tools/build.mjs",
+    "desktop": "npm run build:web && electron .",
+    "package:mac": "npm run build:web && node tools/package.mjs",
+    "test": "node --test tests/face-mocap.test.mjs tests/public.test.mjs",
+    "test:e2e": "node tests/everyday.mjs",
+    "verify": "npm test && npm run build:web && npm run test:full",
+    "test:full": "node --test tests/*.test.mjs",
+    "assets:import": "node tools/import-assets.mjs"
+  },
+  "devDependencies": {
+    "n8ao": "2.0.1",
+    "postprocessing": "6.39.5",
+    "three": "0.186.1",
+    "three-mesh-bvh": "0.9.5",
+    "esbuild": "0.25.10",
+    "electron": "45.1.0",
+    "electron-builder": "26.15.3",
+    "playwright": "1.64.1"
+  },
+  "build": {
+    "appId": "in.lakecity.life",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "desktop/*.cjs",
+      "dist/web/**/*"
+    ],
+    "mac": {
+      "target": "dir",
+      "identity": null,
+      "icon": "art/lake.png",
+      "category": "public.app-category.games"
+    },
+    "linux": {
+      "target": "AppImage"
+    },
+    "win": {
+      "target": "portable"
+    }
+  }
+}
